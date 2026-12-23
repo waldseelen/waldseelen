@@ -8,25 +8,55 @@ Building local-first native tools, AI systems, and exploring what comes **after 
 
 ---
 
-### Selected Projects
+### Featured
 
-#### Native & Systems Tooling
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://raw.githubusercontent.com/waldseelen/BULL/main/assets/logo/bull.svg" width="24" height="24" alt="BULL" align="absmiddle" />
+        &nbsp;<strong><a href="https://github.com/waldseelen/BULL">BULL</a></strong> &nbsp;<code>Rust · Windows</code>
+      </p>
+      <p>Fast native Windows keyboard launcher (<code>Alt+Space</code>) — search the web, switch running apps, find local files, and calculate from one bar.</p>
+      <p><a href="https://github.com/waldseelen/BULL">Repository</a> · <a href="https://github.com/waldseelen/BULL/releases/latest">Release v1.1.1</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://raw.githubusercontent.com/waldseelen/dalga/master/assets/brand/dalga-mark.svg" width="24" height="24" alt="dalga" align="absmiddle" />
+        &nbsp;<strong><a href="https://github.com/waldseelen/dalga">dalga</a></strong> &nbsp;<code>Rust · Linux / Windows</code>
+      </p>
+      <p>Local-first pure-Rust music & media player — YouTube Music, global radio, local library, borderless mpv video, and playlist studio.</p>
+      <p><a href="https://github.com/waldseelen/dalga">Repository</a> · <a href="https://github.com/waldseelen/dalga/releases/latest">Release v0.7.0</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://raw.githubusercontent.com/waldseelen/PREMPT/main/public/favicon.svg" width="24" height="24" alt="PREMPT" align="absmiddle" />
+        &nbsp;<strong><a href="https://github.com/waldseelen/PREMPT">PREMPT</a></strong> &nbsp;<code>React 19 · JS</code>
+      </p>
+      <p>Zero-API, 100% client-side prompt builder — assemble modular blocks into structured, production-grade LLM prompts. No account, no keys.</p>
+      <p><a href="https://github.com/waldseelen/PREMPT">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <img src="https://raw.githubusercontent.com/waldseelen/FCKWIN/main/assets/fckwin.svg" width="24" height="24" alt="FCKWIN" align="absmiddle" />
+        &nbsp;<strong><a href="https://github.com/waldseelen/FCKWIN">FCKWIN</a></strong> &nbsp;<code>PowerShell · Windows</code>
+      </p>
+      <p>Modular, reversible, self-healing Windows 10/11 debloat engine with an interactive dashboard and a <code>SYSTEM</code> Watchdog.</p>
+      <p><a href="https://github.com/waldseelen/FCKWIN">Repository</a> · <a href="https://github.com/waldseelen/FCKWIN/releases/latest">Release v2.1.0</a></p>
+    </td>
+  </tr>
+</table>
+
+### More Open-Source Projects
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| [**`dalga`**](https://github.com/waldseelen/dalga) | `Rust` | Local-first pure-Rust desktop music & media player (YouTube Music, global radio, local library, borderless mpv video) and playlist studio for Linux & Windows. |
-| <img src="https://raw.githubusercontent.com/waldseelen/BULL/main/assets/logo/bull.svg" width="16" height="16" alt="BULL" /> [**`BULL`**](https://github.com/waldseelen/BULL) | `Rust` | Fast, native Windows search launcher (`egui`, `nucleo`, `windows-rs`) — 6.9 MB standalone binary, 5.9 ms fuzzy search across 100k paths, 0% idle CPU. |
-| [**`FCKWIN`**](https://github.com/waldseelen/FCKWIN) | `PowerShell` | Modular, reversible, self-healing Windows 10/11 debloat engine backed by a `SYSTEM` Watchdog. |
-| [**`ICARUS`**](https://github.com/waldseelen/ICARUS) | `C · Assembly · Python` | Universal Linux driver, desktop GUI, and `SH68F89` 64KB flash firmware recovery toolkit for Sinowealth gaming mice. |
-
-#### AI Tooling, Web & Linux Desktop
-
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| [**`PREMPT`**](https://github.com/waldseelen/PREMPT) | `React · JS` | Zero-API, 100% client-side parametric prompting studio and headless CLI compiler for structured prompts. |
-| [**`CONTENTY`**](https://github.com/waldseelen/CONTENTY) | `Python` | Open-source AI production studio, skill set, and PNGTuber pipeline for YouTube & OBS workflows. |
-| [**`Toolie`**](https://github.com/waldseelen/Toolie) | `TypeScript` | Curated developer & utility tools directory with a multi-dimensional taxonomy. |
-| [**`omarchy-market`**](https://github.com/waldseelen/omarchy-market) · [**`omapp`**](https://github.com/waldseelen/omarchy-omapp) · [**`recon`**](https://github.com/waldseelen/omarchy-recon) | `QML · Quickshell` | Native Quickshell plugin suite for Omarchy & Arch Linux: plugin marketplace, app/process manager, and ripgrep launcher. |
+| [**`ICARUS`**](https://github.com/waldseelen/ICARUS) | `Python · C · Assembly` | Universal Linux driver & GUI for the Gamepower Icarus gaming mouse (`258a:0027`) via `/dev/hidraw`. |
+| [**`omarchy-market`**](https://github.com/waldseelen/omarchy-market) · [**`omapp`**](https://github.com/waldseelen/omarchy-omapp) · [**`recon`**](https://github.com/waldseelen/omarchy-recon) | `QML · Quickshell` | Native Quickshell suite for Omarchy & Arch/Hyprland: plugin marketplace, app/task manager & deep uninstaller, and frosted-glass ripgrep finder. |
+| <img src="https://raw.githubusercontent.com/waldseelen/Toolie/main/public/icons/icon-192.png" width="16" height="16" alt="Toolie" align="absmiddle" /> [**`Toolie`**](https://github.com/waldseelen/Toolie) | `Next.js 15 · TypeScript` | Retro pixel-art & CRT web directory of 376 curated useful tools across 7 categories. |
+| <img src="https://raw.githubusercontent.com/waldseelen/NeuroPortal/main/public/icon.png" width="16" height="16" alt="NeuroPortal" align="absmiddle" /> [**`NeuroPortal`**](https://github.com/waldseelen/NeuroPortal) | `Next.js · TypeScript` | Comprehensive Turkish knowledge portal on ADHD, OCD, polymathy & evidence-based study protocols. |
 
 ---
 
